@@ -72,5 +72,5 @@ Existing Algorithms:
             m = n: 
                 a = 1, so Hwang-Lin will compare M[0] to N[0]. This mimics the two-pointer merge, and its behavior will only diverge from the two-pointer merge if the updated ratios indicate a new strategy.
     
-    Essentially, the algorithm-to-beat is Hwang-Lin. While it cannot be beaten at either pole, it does deviate from the bound when n/m is neither particularly large nor small. In this intermediate ratios, the optimal strategy is much less clear. 
+    Essentially, the algorithm-to-beat is Hwang-Lin. While it cannot be beaten at either pole, it does deviate from the bound when n/m is neither particularly large nor small. In these intermediate ratios, the optimal strategy is much less clear. 
         
