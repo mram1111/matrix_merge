@@ -1,4 +1,4 @@
-This program introduces matrix_merge, a novel merging algorithm, and compares it to other known merging algorithms.
+This program introduces matrix_merge, a merging algorithm, and compares it to prior merging algorithms.
 
 In short, matrix_merge conceptualizes a merge between two lists as finding the "correct" monotone path through a matrix.
 
